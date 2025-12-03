@@ -1,0 +1,16 @@
+D:\WIN_FORMS\Diallogbox\bin\Debug\net8.0-windows\Diallogbox.exe
+D:\WIN_FORMS\Diallogbox\bin\Debug\net8.0-windows\Diallogbox.deps.json
+D:\WIN_FORMS\Diallogbox\bin\Debug\net8.0-windows\Diallogbox.runtimeconfig.json
+D:\WIN_FORMS\Diallogbox\bin\Debug\net8.0-windows\Diallogbox.dll
+D:\WIN_FORMS\Diallogbox\bin\Debug\net8.0-windows\Diallogbox.pdb
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.Form1.resources
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.csproj.GenerateResource.cache
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.GeneratedMSBuildEditorConfig.editorconfig
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.AssemblyInfoInputs.cache
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.AssemblyInfo.cs
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.dll
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\refint\Diallogbox.dll
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.pdb
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\Diallogbox.genruntimeconfig.cache
+D:\WIN_FORMS\Diallogbox\obj\Debug\net8.0-windows\ref\Diallogbox.dll

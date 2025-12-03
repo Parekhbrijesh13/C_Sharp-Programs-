@@ -1,0 +1,10 @@
+D:\WIN_FORMS\CALCY\bin\Debug\CALCY.exe.config
+D:\WIN_FORMS\CALCY\bin\Debug\CALCY.exe
+D:\WIN_FORMS\CALCY\bin\Debug\CALCY.pdb
+D:\WIN_FORMS\CALCY\obj\Debug\CALCY.csproj.AssemblyReference.cache
+D:\WIN_FORMS\CALCY\obj\Debug\CALCY.Form1.resources
+D:\WIN_FORMS\CALCY\obj\Debug\CALCY.Properties.Resources.resources
+D:\WIN_FORMS\CALCY\obj\Debug\CALCY.csproj.GenerateResource.cache
+D:\WIN_FORMS\CALCY\obj\Debug\CALCY.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\CALCY\obj\Debug\CALCY.exe
+D:\WIN_FORMS\CALCY\obj\Debug\CALCY.pdb

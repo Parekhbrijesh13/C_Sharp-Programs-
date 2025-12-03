@@ -1,0 +1,13 @@
+D:\WIN_FORMS\LOGIN_REG\bin\Debug\Database1.mdf
+D:\WIN_FORMS\LOGIN_REG\bin\Debug\Database1_log.ldf
+D:\WIN_FORMS\LOGIN_REG\bin\Debug\LOGIN_REG.exe.config
+D:\WIN_FORMS\LOGIN_REG\bin\Debug\LOGIN_REG.exe
+D:\WIN_FORMS\LOGIN_REG\bin\Debug\LOGIN_REG.pdb
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.csproj.AssemblyReference.cache
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.Properties.Resources.resources
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.csproj.GenerateResource.cache
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.exe
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.pdb
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.login.resources
+D:\WIN_FORMS\LOGIN_REG\obj\Debug\LOGIN_REG.registration.resources

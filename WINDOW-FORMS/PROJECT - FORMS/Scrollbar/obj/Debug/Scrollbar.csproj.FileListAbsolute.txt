@@ -1,0 +1,10 @@
+D:\WIN_FORMS\Scrollbar\bin\Debug\Scrollbar.exe.config
+D:\WIN_FORMS\Scrollbar\bin\Debug\Scrollbar.exe
+D:\WIN_FORMS\Scrollbar\bin\Debug\Scrollbar.pdb
+D:\WIN_FORMS\Scrollbar\obj\Debug\Scrollbar.csproj.AssemblyReference.cache
+D:\WIN_FORMS\Scrollbar\obj\Debug\Scrollbar.Form1.resources
+D:\WIN_FORMS\Scrollbar\obj\Debug\Scrollbar.Properties.Resources.resources
+D:\WIN_FORMS\Scrollbar\obj\Debug\Scrollbar.csproj.GenerateResource.cache
+D:\WIN_FORMS\Scrollbar\obj\Debug\Scrollbar.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\Scrollbar\obj\Debug\Scrollbar.exe
+D:\WIN_FORMS\Scrollbar\obj\Debug\Scrollbar.pdb

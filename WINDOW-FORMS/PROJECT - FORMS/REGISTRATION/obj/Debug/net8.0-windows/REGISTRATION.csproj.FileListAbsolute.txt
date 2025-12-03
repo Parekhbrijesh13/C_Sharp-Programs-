@@ -1,0 +1,16 @@
+D:\WIN_FORMS\REGISTRATION\bin\Debug\net8.0-windows\REGISTRATION.exe
+D:\WIN_FORMS\REGISTRATION\bin\Debug\net8.0-windows\REGISTRATION.deps.json
+D:\WIN_FORMS\REGISTRATION\bin\Debug\net8.0-windows\REGISTRATION.runtimeconfig.json
+D:\WIN_FORMS\REGISTRATION\bin\Debug\net8.0-windows\REGISTRATION.dll
+D:\WIN_FORMS\REGISTRATION\bin\Debug\net8.0-windows\REGISTRATION.pdb
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.Form1.resources
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.csproj.GenerateResource.cache
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.GeneratedMSBuildEditorConfig.editorconfig
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.AssemblyInfoInputs.cache
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.AssemblyInfo.cs
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.dll
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\refint\REGISTRATION.dll
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.pdb
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\REGISTRATION.genruntimeconfig.cache
+D:\WIN_FORMS\REGISTRATION\obj\Debug\net8.0-windows\ref\REGISTRATION.dll

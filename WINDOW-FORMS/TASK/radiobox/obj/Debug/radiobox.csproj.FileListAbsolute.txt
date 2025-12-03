@@ -1,0 +1,10 @@
+D:\WIN_FORMS\radiobox\bin\Debug\radiobox.exe.config
+D:\WIN_FORMS\radiobox\bin\Debug\radiobox.exe
+D:\WIN_FORMS\radiobox\bin\Debug\radiobox.pdb
+D:\WIN_FORMS\radiobox\obj\Debug\radiobox.csproj.AssemblyReference.cache
+D:\WIN_FORMS\radiobox\obj\Debug\radiobox.Form1.resources
+D:\WIN_FORMS\radiobox\obj\Debug\radiobox.Properties.Resources.resources
+D:\WIN_FORMS\radiobox\obj\Debug\radiobox.csproj.GenerateResource.cache
+D:\WIN_FORMS\radiobox\obj\Debug\radiobox.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\radiobox\obj\Debug\radiobox.exe
+D:\WIN_FORMS\radiobox\obj\Debug\radiobox.pdb

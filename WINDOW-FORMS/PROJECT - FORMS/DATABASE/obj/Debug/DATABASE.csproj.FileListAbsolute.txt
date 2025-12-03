@@ -1,0 +1,14 @@
+D:\WIN_FORMS\DATABASE\bin\Debug\Database1.mdf
+D:\WIN_FORMS\DATABASE\bin\Debug\Database1_log.ldf
+D:\WIN_FORMS\DATABASE\bin\Debug\DATABASE.exe.config
+D:\WIN_FORMS\DATABASE\bin\Debug\DATABASE.exe
+D:\WIN_FORMS\DATABASE\bin\Debug\DATABASE.pdb
+D:\WIN_FORMS\DATABASE\obj\Debug\DATABASE.csproj.AssemblyReference.cache
+D:\WIN_FORMS\DATABASE\obj\Debug\DATABASE.Form1.resources
+D:\WIN_FORMS\DATABASE\obj\Debug\DATABASE.Properties.Resources.resources
+D:\WIN_FORMS\DATABASE\obj\Debug\DATABASE.csproj.GenerateResource.cache
+D:\WIN_FORMS\DATABASE\obj\Debug\DATABASE.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\DATABASE\obj\Debug\DATABASE.exe
+D:\WIN_FORMS\DATABASE\obj\Debug\DATABASE.pdb
+D:\WIN_FORMS\DATABASE\bin\Debug\Database2.mdf
+D:\WIN_FORMS\DATABASE\bin\Debug\Database2_log.ldf

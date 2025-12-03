@@ -1,0 +1,17 @@
+D:\WIN_FORMS\MDIFORMS\bin\Debug\net8.0-windows\MDIFORMS.exe
+D:\WIN_FORMS\MDIFORMS\bin\Debug\net8.0-windows\MDIFORMS.deps.json
+D:\WIN_FORMS\MDIFORMS\bin\Debug\net8.0-windows\MDIFORMS.runtimeconfig.json
+D:\WIN_FORMS\MDIFORMS\bin\Debug\net8.0-windows\MDIFORMS.dll
+D:\WIN_FORMS\MDIFORMS\bin\Debug\net8.0-windows\MDIFORMS.pdb
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.Form1.resources
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.csproj.GenerateResource.cache
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.GeneratedMSBuildEditorConfig.editorconfig
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.AssemblyInfoInputs.cache
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.AssemblyInfo.cs
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.csproj.CoreCompileInputs.cache
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.dll
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\refint\MDIFORMS.dll
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.pdb
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.genruntimeconfig.cache
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\ref\MDIFORMS.dll
+D:\WIN_FORMS\MDIFORMS\obj\Debug\net8.0-windows\MDIFORMS.Form2.resources
